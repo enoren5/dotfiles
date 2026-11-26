@@ -461,7 +461,7 @@
           "enabled": true,
           "showWorkspaceIndex": false,
           "showWorkspaceName": true,
-          "showWorkspacePadding": true,
+          "showWorkspacePadding": false,
           "showWorkspaceApps": false,
           "workspaceDragReorder": true,
           "maxWorkspaceIcons": 3,
@@ -624,7 +624,7 @@
   "frameScreenPreferences": [
     "all"
   ],
-  "frameBarSize": 40,
+  "frameBarSize": 36,
   "frameShowOnOverview": false,
   "frameBlurEnabled": true,
   "frameCloseGaps": true,
@@ -831,8 +831,8 @@
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
-      "spacing": 4,
-      "itemSpacing": 4,
+      "spacing": 6,
+      "itemSpacing": 6,
       "margin": 0,
       "bottomGap": 0,
       "transparency": 1,
@@ -896,5 +896,6 @@
   },
   "dmsWindowsFloatingSeeded": [
     "hyprland"
-  ]
+  ],
+  "density": "compact"
 }
