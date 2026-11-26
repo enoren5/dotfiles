@@ -1,0 +1,14 @@
+# User matugen templates, merged into DMS (Dux Modular Shell) theme generation
+# because settings.json has "runUserMatugenTemplates": true.
+# Colors come from the active DMS theme (currently the Catppuccin custom theme),
+# so change the palette in DMS settings, not here.
+
+[templates.btop]
+input_path = '~/.config/matugen/templates/btop.theme'
+output_path = '~/.config/btop/themes/dank.theme'
+
+[templates.nvchad]
+input_path = '~/.config/matugen/templates/nvchad-base46.lua'
+output_path = '~/.config/nvim/lua/themes/dank.lua'
+# base46 caches compiled highlights; rebuild them so new colors apply on next start
+post_hook = 'nvim --headless -c "lua require(\"base46\").load_all_highlights()" -c "qa" >/dev/null 2>&1 &'
