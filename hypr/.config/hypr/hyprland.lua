@@ -47,6 +47,10 @@ hl.config({
 		disable_hyprland_logo = true,
 		disable_splash_rendering = true,
 	},
+	render = {
+		-- Default (1) flips the monitor to HDR when a window goes fullscreen (e.g. F11 in Chrome)
+		cm_auto_hdr = 0,
+	},
 	dwindle = {
 		preserve_split = true,
 	},
