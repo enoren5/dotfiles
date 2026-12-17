@@ -102,14 +102,20 @@
           "workspaceFocusedBorderEnabled": true,
           "workspaceFocusedBorderColor": "primaryContainer",
           "workspaceFocusedBorderThickness": 1,
-          "workspaceIndicatorStyle": "pills",
+          "workspaceIndicatorStyle": "cards",
           "showWorkspaceIndex": false,
           "showWorkspaceApps": false,
           "reverseScrolling": false,
-          "workspaceIndicatorCompact": false,
-          "workspaceIndicatorRoundness": -1
+          "workspaceIndicatorCompact": true,
+          "workspaceIndicatorRoundness": -1,
+          "showSpecialWorkspaces": false,
+          "showOccupiedWorkspacesOnly": false
         },
-        "focusedWindow"
+        "focusedWindow",
+        {
+          "id": "appsDock",
+          "enabled": true
+        }
       ],
       "centerWidgets": [
         "music",
@@ -168,7 +174,7 @@
       "widgetOutlineOpacity": 0.81,
       "widgetOutlineThickness": 4,
       "fontScale": 1.17,
-      "iconScale": 1.25,
+      "iconScale": 0.91,
       "autoHide": false,
       "autoHideStrict": false,
       "autoHideDelay": 250,
@@ -396,6 +402,7 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
@@ -729,5 +736,7 @@
   "m3ElevationEnabled": true,
   "matugenTemplateKitty": true,
   "frameBlurEnabled": false,
-  "frameMode": "separate"
+  "frameMode": "separate",
+  "audioMono": false,
+  "bluetoothMprisEnabled": true
 }
